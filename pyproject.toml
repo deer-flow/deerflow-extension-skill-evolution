@@ -5,6 +5,7 @@ description = "Example: evidence-gated skill self-evolution through the host Ski
 readme = "README.md"
 requires-python = ">=3.12"
 license = "MIT"
+license-files = ["LICENSE"]
 dependencies = [
     "deerflow-extension-api>=0.2.11,<0.3",
     "fastapi>=0.115.0,<1",
